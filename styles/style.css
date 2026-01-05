@@ -1,0 +1,73 @@
+/* General reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* variables */
+:root {
+    /* colors */
+    --txt-color: black;
+    --accent-color: pink;
+}
+
+/* ---mobile first styling--- */
+
+/* header styles */
+header {
+    padding: .5em;
+    margin-bottom: 1em;
+}
+nav ul {
+    display: flex;
+    justify-content: space-around;
+}
+nav li {
+    list-style: none;
+}
+nav a {
+    padding: .5em;
+    text-decoration: none;
+    color: var(--txt-color);
+}
+nav a:hover {
+    color: var(--accent-color);
+}
+
+/* main/general styles */
+h2 {
+    padding-left: 1rem;
+}
+
+/* about styling */
+#about-pic img {
+    border-radius: 48px;
+    border: 2px var(--accent-color) dashed;
+}
+#about-pic figcaption {
+    font-size: smaller;
+    padding: 12px;
+}
+#about p {
+    padding: .5em 1em;
+}
+
+/* project styling */
+#project-container {
+    display: grid;
+}
+.project-card {
+    margin: 1rem;
+    border: 2px var(--accent-color) dashed;
+    border-radius: 12px;
+}
+.project-card-main-media {
+    border-bottom: 2px solid;
+}
+.project-card-main-media img {
+    width: 100%;
+}
+.project-card h3, .project-card-summary {
+    padding: 1rem;
+}
