@@ -31,7 +31,7 @@ nav a {
     text-decoration: none;
     color: var(--txt-color);
 }
-nav a:hover {
+nav a:hover, nav a:active {
     color: var(--accent-color);
 }
 
@@ -58,7 +58,7 @@ h2 {
     display: grid;
 }
 .project-card {
-    margin: 1rem;
+    margin: .5rem 0;
     border: 2px var(--accent-color) dashed;
     border-radius: 12px;
 }
@@ -68,6 +68,33 @@ h2 {
 .project-card-main-media img {
     width: 100%;
 }
-.project-card h3, .project-card-summary {
+.project-card-main-media figcaption {
+    text-align: right;
+}
+.project-card-title, .project-card-summary {
     padding: 1rem;
+}
+.project-card-title {
+    padding-bottom: 0;
+}
+.project-card-summary {
+    padding-top: 0;
+}
+
+/* contact styling */
+.contact-list {
+    display: flex;
+    justify-content: space-around;
+    padding: 2rem;
+    padding-left: 0;
+}
+.contact-list li {
+    list-style: none;
+}
+.contact-list a {
+    text-decoration: none;
+    color: var(--txt-color);
+}
+.contact-list a:hover, .contact-list a:active{
+    color: var(--accent-color);
 }
